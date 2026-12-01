@@ -177,6 +177,15 @@ Future security improvements will include:
 - Secure authentication and session management.
 - Protection against CSRF attacks.
 - Secure configuration of database credentials.
+- <img width="959" height="465" alt="Screenshot 2026-12-01 143054" src="https://github.com/user-attachments/assets/13ef6bde-0fba-4aa3-968b-0f2a55595e94" />
+
+<img width="959" height="503" alt="Screenshot 2026-12-01 142830" src="https://github.com/user-attachments/assets/e08bbd8c-765b-4a57-927b-fd2927e8be16" />
+<img width="959" height="496" alt="Screenshot 2026-12-01 143007" src="https://github.com/user-attachments/assets/6676575f-2dc2-4a0e-bccc-9e2113b4133e" />
+
+<img width="959" height="500" alt="Screenshot 2026-12-01 142920" src="https://github.com/user-attachments/assets/250427f7-ece9-4ca0-b39a-32dffd7a53f4" />
+
+
+
 
 ## 🤝 Open Source Collaboration
 
